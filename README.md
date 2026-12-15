@@ -1,5 +1,11 @@
 # Thrive Wellness Pilates
 
+> **Live:** [thrive-wellness-pilates.onrender.com](https://thrive-wellness-pilates.onrender.com) (free tier, the first load can take up to a minute) · **Case study:** [portfolio](https://muaaz-abdool-gaffoor.github.io/projects/thrive-wellness-pilates.html)
+>
+> Final-year capstone built for a real client, a Pilates studio in Johannesburg, and now used by its customers. I led the team of four and built the booking, session and waitlist features. 258 automated tests.
+
+<img src="docs/screenshots/thrive-1.webp" width="32%"> <img src="docs/screenshots/thrive-2.webp" width="32%"> <img src="docs/screenshots/thrive-3.webp" width="32%">
+
 A booking and studio-management system for Thrive Wellness Pilates, built with ASP.NET Core MVC (.NET 8) and PostgreSQL.
 
 Live site: https://thrive-wellness-pilates.onrender.com
